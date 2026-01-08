@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Erfahrung",
+    "props": [
+      {"key": "Word", "value": "die Erfahrung", "order": 0},
+      {"key": "English", "value": "experience", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "bemerken",
+    "props": [
+      {"key": "Word", "value": "bemerken", "order": 0},
+      {"key": "English", "value": "to notice, to observe", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "Ausbildung",
+    "props": [
+      {"key": "Word", "value": "die Ausbildung", "order": 0},
+      {"key": "English", "value": "training, education, apprenticeship", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "verbinden",
+    "props": [
+      {"key": "Word", "value": "verbinden", "order": 0},
+      {"key": "English", "value": "to connect, to link, to join", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "Entscheidung",
+    "props": [
+      {"key": "Word", "value": "die Entscheidung", "order": 0},
+      {"key": "English", "value": "decision, choice", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "Umgebung",
+    "props": [
+      {"key": "Word", "value": "die Umgebung", "order": 0},
+      {"key": "English", "value": "surroundings, environment, area", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "entwickeln",
+    "props": [
+      {"key": "Word", "value": "entwickeln", "order": 0},
+      {"key": "English", "value": "to develop, to evolve", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "Gelegenheit",
+    "props": [
+      {"key": "Word", "value": "die Gelegenheit", "order": 0},
+      {"key": "English", "value": "opportunity, occasion, chance", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "erklären",
+    "props": [
+      {"key": "Word", "value": "erklären", "order": 0},
+      {"key": "English", "value": "to explain, to declare", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  },
+  {
+    "id": "Verhalten",
+    "props": [
+      {"key": "Word", "value": "das Verhalten", "order": 0},
+      {"key": "English", "value": "behavior, conduct", "order": 1},
+      {"key": "German_Sentences", "value": "", "order": 2},
+      {"key": "English_Sentences", "value": "", "order": 3}
+    ]
+  }
+]

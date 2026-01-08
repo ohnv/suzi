@@ -1,0 +1,44 @@
+{
+    "debug": true,
+    "plugin_settings": {
+        "datasource_providers": {
+            "anki": {
+                "api_url": "http://localhost:8765"
+            },
+            "mock-generated-datasource-provider": {
+                "get_delay_ms": 20,
+                "set_delay_ms": 20,
+                "data_sources": [
+                    {
+                        "id": "users",
+                        "fields": ["user_id", "username", "email", "age"],
+                        "item_count": 100,
+                        "seed": 1
+                    },
+                    {
+                        "id": "products",
+                        "fields": ["product_id", "title", "price", "description", "status"],
+                        "item_count": 750,
+                        "seed": 1
+                    },
+                    {
+                        "id": "orders",
+                        "fields": ["order_id", "customer_id", "amount", "date", "status"],
+                        "item_count": 2000,
+                        "seed": 1
+                    }
+                ]
+            }
+        },
+        "transform_providers": {
+            "ollama": {
+                "api_url": "http://localhost:11434/api/",
+                "thinking": true,
+                "max_tokens": 2000
+            },
+            "anthropic": {
+                "api_key": "<TODO: ADD KEY>"
+            }
+        }
+    }
+}

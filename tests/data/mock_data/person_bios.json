@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mock-item-a",
+    "props": [
+      {"key": "name", "value": "John", "order": 0},
+      {"key": "age", "value": "17", "order": 1},
+      {"key": "biography", "value": "", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-b",
+    "props": [
+      {"key": "name", "value": "Sarah", "order": 0},
+      {"key": "age", "value": "24", "order": 1},
+      {"key": "biography", "value": "Works as a software engineer in Seattle.", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-c",
+    "props": [
+      {"key": "name", "value": "Mike", "order": 0},
+      {"key": "age", "value": "31", "order": 1},
+      {"key": "biography", "value": "", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-d",
+    "props": [
+      {"key": "name", "value": "Emma", "order": 0},
+      {"key": "age", "value": "19", "order": 1},
+      {"key": "biography", "value": "Currently studying biology at university.", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-e",
+    "props": [
+      {"key": "name", "value": "David", "order": 0},
+      {"key": "age", "value": "45", "order": 1},
+      {"key": "biography", "value": "", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-f",
+    "props": [
+      {"key": "name", "value": "Lisa", "order": 0},
+      {"key": "age", "value": "28", "order": 1},
+      {"key": "biography", "value": "Enjoys hiking and photography.", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-g",
+    "props": [
+      {"key": "name", "value": "Alex", "order": 0},
+      {"key": "age", "value": "22", "order": 1},
+      {"key": "biography", "value": "", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-h",
+    "props": [
+      {"key": "name", "value": "Rachel", "order": 0},
+      {"key": "age", "value": "36", "order": 1},
+      {"key": "biography", "value": "Former teacher now running a small bakery.", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-i",
+    "props": [
+      {"key": "name", "value": "Tom", "order": 0},
+      {"key": "age", "value": "41", "order": 1},
+      {"key": "biography", "value": "", "order": 2}
+    ]
+  },
+  {
+    "id": "mock-item-j",
+    "props": [
+      {"key": "name", "value": "Nina", "order": 0},
+      {"key": "age", "value": "29", "order": 1},
+      {"key": "biography", "value": "Freelance graphic designer based in Austin.", "order": 2}
+    ]
+  }
+]

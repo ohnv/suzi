@@ -1,0 +1,21 @@
+/.venv
+.idea
+**/__pycache__
+**/.DS_Store
+.pytest_cache
+
+# Ignore app_settings as they could contain secrets
+app_settings.json
+tests/data/app_settings.json
+
+# Ignore data generated during manual testing
+user_data/
+
+# Ignore data generated during programmatic testing
+tests/user_data
+
+# Ignore folders used with editable installs.
+**.egg-info
+
+# Ignore test log
+log_pytest.log

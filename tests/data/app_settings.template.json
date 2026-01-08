@@ -1,0 +1,55 @@
+{
+    "plugin_settings": {
+        "datasource_providers": {
+            "anki": {
+                "api_url": "http://localhost:8765"
+            },
+            "mock-json-datasource-provider": {
+                "get_delay_ms": 25,
+                "set_delay_ms": 30,
+                "data_sources": [
+                    "mock_data/german_deck.json",
+                    "mock_data/person_bios.json"
+                ]
+            },
+            "mock-generated-datasource-provider": {
+                "data_sources": [
+                    {
+                        "id": "users",
+                        "fields": ["user_id", "username", "email", "age"],
+                        "item_count": 10000,
+                        "seed": null,
+                        "delay_ms": 30
+                    },
+                    {
+                        "id": "products",
+                        "fields": ["product_id", "title", "price", "description", "status"],
+                        "item_count": 5000,
+                        "seed": null,
+                        "delay_ms": 40
+                    },
+                    {
+                        "id": "orders",
+                        "fields": ["order_id", "email", "customer_id", "amount", "date", "status"],
+                        "item_count": 25000,
+                        "seed": null,
+                        "delay_ms": 50
+                    }
+                ]
+            }
+        },
+        "transform_providers": {
+            "ollama": {
+                "api_url": "http://localhost:11434/api/",
+                "thinking": true,
+                "max_tokens": 2000
+            },
+            "anthropic": {
+                "api_key": "<TODO: ADD KEY>"
+            },
+            "mock-transform-provider": {
+                "transform_delay_ms": 25
+            }
+        }
+    }
+}

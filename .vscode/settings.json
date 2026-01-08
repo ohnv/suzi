@@ -1,0 +1,31 @@
+{
+    "cSpell.words": [
+        "ailine",
+        "anki",
+        "asyncio",
+        "callsite",
+        "callsites",
+        "executemany",
+        "executescript",
+        "lastrowid",
+        "popleft",
+        "pytest",
+        "tcss",
+        "Textualize",
+        "textuals"
+    ],
+    // "workbench.editor.customLabels.patterns": {
+    //     // Renders files within the 'services' folder as (essentially)
+    //     // "<servicename>/<filename>", regardless of how deeply nested they are
+    //     // This can help if working on services which have e.g.:
+    //     // services/run/context.py
+    //     // services/pipeline/context.py
+    //     // services/transform/context.py etc
+    //     "**/services/**/*.py": "${dirname(-3)}/${filename}.${extname}"
+    // },
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}

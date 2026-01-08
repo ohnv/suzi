@@ -1,0 +1,156 @@
+# Contains class-less Widget overrides
+
+Label {
+    height: 1;
+}
+
+Button {
+  width: auto;
+  height: auto;
+
+  text-style: none; 
+  color: $text;
+  background: $surface;
+  border: block $surface;
+
+  &.-textual-compact {
+    border: none !important;
+  }
+
+  &:focus {
+    text-style: bold;
+    background: $surface-lighten-2;
+  }
+
+  &:hover {
+    color: $text;
+    background: $surface-lighten-1;
+    border: block $surface-lighten-1;
+  }
+
+  &.-primary {
+    background: $primary;
+    border: block $primary;
+    &:hover {
+      background: $primary-lighten-1;
+      border: block $primary-lighten-1;
+    }
+    &:focus {
+      background: $primary-lighten-2;
+      border: block $primary-lighten-2;
+    }
+  }
+
+  &.-warning {
+    background: $warning-darken-1;
+    border: block $warning-darken-1;
+    color: $text;
+    &:hover {
+      color: $text;
+      background: $warning;
+        border: block $warning;
+    }
+
+    &:focus {
+      color: $text;
+      background: $warning-lighten-1;
+      border: block $warning-lighten-1;
+    }
+  }
+
+
+  # TODO: Add these styles when I need them.
+  # &.-success {
+  #   background: $success-muted;
+  #   border: block $success-muted;
+  #   color: $text-success;
+  #   &:hover {
+  #       color: $text;
+  #       background: $success;
+  #       border: block $success;
+  #   }
+  # }
+  # &.-error {
+  #     background: $error-muted;
+  #     border: block $error-muted;
+  #     color: $text-error;
+  #     &:hover {
+  #         color: $text;
+  #         background: $error;
+  #         border: block $error;
+  #     }
+  # }
+
+
+}
+
+Container {
+    height: auto;
+}
+
+Vertical {
+  height: auto;
+}
+
+VerticalScroll {
+  height: 1fr;
+  overflow-y: auto;
+
+  &.bordered {
+    border: solid $primary;
+
+    & :focus {
+      border: solid $accent;
+    }
+  }
+}
+
+Switch {
+    height: 1;
+    width: auto;
+    border:  none;
+    padding: 0;
+}
+
+Horizontal {
+  height: auto;
+}
+
+Screen {
+  height: 50;
+}
+
+ListView {
+  padding: 0 1;
+  background: transparent;
+}
+
+Rule.padded {
+  margin: 1 1;
+}
+
+SelectionList {
+  border: solid $foreground-muted;
+  background: transparent;
+
+  .selection-list--button {
+    color: $foreground 40%
+  }
+
+  .selection-list--button-selected {
+    color: $accent;
+  }
+
+  .selection-list--button-highlighted {
+    color: $foreground 40%
+  }
+
+  .selection-list--button-selected-highlighted {
+    color: $accent;
+  }
+
+  .option-list--option-highlighted {
+    background: $foreground 20%;
+  }
+}
+

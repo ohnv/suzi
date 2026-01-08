@@ -1,0 +1,70 @@
+[project]
+name = "suzi"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "textual",
+    "textual-dev",
+    "textual[syntax]",
+    "aiosqlite",
+    "pydantic",
+    "httpx",
+    "pyperclip",
+    "requests",
+    "pytest",
+    "pytest-repeat",
+    "pytest-watcher"
+]
+readme = "README.md"
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSE.LESSER"]
+keywords = ["ai", "pipeline", "data processing"]
+
+[tool.basedpyright]
+reportUnusedCoroutine = "error"
+
+[project.scripts]
+ailine = "ailine.__main__:main"             # allows dev to simply type 'ailine'
+ailine-dev = "ailine.__main__:main_dev"
+
+[tool.setuptools.packages.find]
+where = ["."]
+# Used with 'pip install -e .' to create editable install for dev
+include = ["ailine"]
+
+[tool.pytest]
+asyncio_mode = "auto" # Allows usage of async test functions without decorator
+
+# Useful location attributes:
+# %(filename)s - Just the filename (e.g., app.py)
+# %(pathname)s - Full path (e.g., /home/user/project/app.py)
+# %(lineno)d - Line number
+# %(funcName)s - Function name
+# %(module)s - Module name (filename without .py)
+
+log_cli = true
+log_cli_level = "INFO"
+log_cli_format = "[%(levelname)s] %(filename)s:%(lineno)d - %(message)s"
+log_cli_date_format = "%H:%M:%S"
+log_file="log_pytest.log"
+log_file_level="INFO"
+addopts = [
+    "-s",
+    # "-rP",  # Show captured output for PASSED tests
+    # "-rx",  # Show captured output for FAILED tests,
+    "--color=yes",
+    "-ra",                      # Show summary of all test outcomes
+    "--strict-markers",         # Error on unknown markers
+    "--strict-config",          # Error on unknown config options
+    "--showlocals",             # Show local variables in tracebacks
+    "-v"                       # Verbose
+]
+
+[tool.pytest-watcher]
+now = true
+clear = true
+delay = 2
+runner = "pytest"
+runner_args = []
+# patterns = ["*.py"]
+# ignore_patterns = []

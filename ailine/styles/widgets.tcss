@@ -1,0 +1,148 @@
+# ------------------------------------------------------------------------------
+# Custom (Generic) Textual Widgets ---------------------------------------------
+ModeRouter {
+  height: 100vh;
+  layout: grid;
+  grid-rows: 1fr auto;
+}
+
+#app-padding {
+  height: 1fr;
+  padding: 1 2;
+  layout: grid;
+  grid-rows: auto 1fr;
+}
+
+Footer {
+  background: transparent
+}
+
+CustomHeader {
+  layout: horizontal;
+  padding: 0 0 1 0;
+
+  .title {
+    color: $accent-lighten-1;
+  }
+
+  .version {
+    color: $accent-lighten-1 60%;
+    margin-left: 2;
+  }
+
+  .header-tabs {
+    dock: right;
+    width: auto;
+  }
+
+  .header-tabs Button {
+    
+      color: $secondary;
+      margin-left: 1;
+      height: 1;
+      padding: 0 0;
+      background: $accent-muted 30%;
+      border: none;
+
+      &:hover {
+        color: $secondary-lighten-3;
+      }
+
+      &.active {
+        color: $text-accent;
+        background: $accent-muted;      
+      }
+
+      &.inactive {
+        # opacity: 70%;
+      }
+
+      &:focus {
+        background: $accent-muted;  
+      }
+  }
+
+  RouteDisplay {
+    color: $primary-background-lighten-3;
+    height: 1;
+  }
+
+}
+
+ModalScreen {
+  align: center middle;
+}
+
+Container.modal-dialog {
+    align: center middle;
+    width: 1fr;
+    height: 1fr;
+    background: $panel;
+    border: panel $border;
+    padding: 1 2 0 1;
+    margin: 5 10;
+
+    border-title-align: center;
+    border-title-style: bold;
+
+    &.small {
+      width: 50;
+      height: 12;
+    }
+}
+
+NvTextArea {
+  opacity: 100%;
+  overflow-y: auto;
+}
+
+NvTextArea.raw-file-view {
+  background: transparent;
+  border: none;
+  opacity: 100%;
+  overflow-x: hidden;
+}
+
+SectionContainer {
+    height: auto;
+    border: inner $background-lighten-1 40%;
+    background: $background-lighten-1 40%;
+    padding: 1 1 0 1;
+    border-title-align: left;
+    border-title-color: $text;
+}
+
+SelectionPending {
+  hatch: right white 20%;
+  height: 1fr;
+  width: 1fr;
+  align: center middle;
+}
+
+DataSourceSelection {
+  height: 1fr
+}
+
+NvProgressBar {
+
+  layout: horizontal;
+
+  .complete {
+    color: $secondary;
+    text-style: bold;
+  }
+
+  .failed {
+    color: $text-error;
+  }
+
+  .incomplete {
+      color: $background-lighten-2;
+  }
+
+}
+
+NvRepeat {
+  height: 1;
+  width: 1fr;
+}

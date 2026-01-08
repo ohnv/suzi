@@ -1,0 +1,76 @@
+PipelineStepListItem {
+  border: none;
+  outline: round $foreground 10%;
+  padding: 1 2;
+  border-title-align: left;
+
+  &.selected {
+    outline: round $foreground 50%
+  }
+
+  .config-text {
+    color: $foreground 30%;
+  }
+
+  .dependency-list {
+    color: $foreground 60%
+  }
+}
+
+Grid#pipeline-screen-grid {
+  # Just a temp container widget
+  layout: grid;
+  grid-size: 4 8;
+
+  # Left-side pane
+  & Container#pipeline-step-list {
+    height: 1fr;
+    column-span: 1;
+    row-span: 8;
+  }
+
+  # Right-side pane
+  & Container#action-step-config {
+    height: 1fr;
+    column-span: 3;
+    row-span: 8;
+
+    # Right-side pane sub-grid
+    & Container#action-step-config-grid {
+      height: 1fr;
+      max-height: 100%;
+      layout: grid;
+      grid-size: 3 1;
+
+      & ActionStepBasicConfig {
+        height: 1fr;
+      }
+
+      & DataSourceAndBatchConfiguration {
+        height: 1fr;
+        max-height: 100%;    
+      }
+
+      & ActionStepTransformConfig {
+        height: 1fr;
+      }
+
+    }
+
+  }
+  
+  & FileRawSettings {
+    column-span: 2;
+    row-span: 3;
+  }
+ 
+}
+
+BatchSettings {
+  height: 1fr;
+}
+
+BatchSelectionList {
+  height: 1fr;
+  max-height: 100%;
+}

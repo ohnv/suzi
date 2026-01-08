@@ -1,0 +1,24 @@
+EditTransformScreen Grid#edit-transform-grid {
+  layout: grid;
+  grid-size: 16 6;
+
+  & PreviewDataSource {
+    column-span: 6;
+    row-span: 6;
+  }
+
+  & TransformProviderContainer {
+    column-span: 5;
+    row-span: 2;
+  }
+
+  & FileRawSettings {
+    column-span: 5;
+    row-span: 2;
+  }
+
+  & InstructionSettings {
+    column-span: 10;
+    row-span: 4;
+  }
+}

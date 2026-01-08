@@ -1,0 +1,19 @@
+SettingsScreen BorderedContainer {
+    layout: grid;
+    grid-size: 4 4;
+    grid-gutter: 1 1;
+    height: 1fr;
+
+    .settings-todo {
+        column-span: 4;
+        row-span: 1;
+    }
+
+    .plugin-broadcast-log {
+        column-span: 4;
+        row-span: 3;
+        height: 1fr;
+    }
+}
+
+

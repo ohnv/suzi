@@ -1,0 +1,231 @@
+/* Primary color classes */
+.primary { color: $primary; }
+.primary-lighten-1 { color: $primary-lighten-1; }
+.primary-lighten-2 { color: $primary-lighten-2; }
+.primary-lighten-3 { color: $primary-lighten-3; }
+.primary-darken-1 { color: $primary-darken-1; }
+.primary-darken-2 { color: $primary-darken-2; }
+.primary-darken-3 { color: $primary-darken-3; }
+
+.bg-primary { background: $primary; }
+.bg-primary-lighten-1 { background: $primary-lighten-1; }
+.bg-primary-lighten-2 { background: $primary-lighten-2; }
+.bg-primary-lighten-3 { background: $primary-lighten-3; }
+.bg-primary-darken-1 { background: $primary-darken-1; }
+.bg-primary-darken-2 { background: $primary-darken-2; }
+.bg-primary-darken-3 { background: $primary-darken-3; }
+
+
+/* Secondary color classes */
+.secondary { color: $secondary; }
+.secondary-lighten-1 { color: $secondary-lighten-1; }
+.secondary-lighten-2 { color: $secondary-lighten-2; }
+.secondary-lighten-3 { color: $secondary-lighten-3; }
+.secondary-darken-1 { color: $secondary-darken-1; }
+.secondary-darken-2 { color: $secondary-darken-2; }
+.secondary-darken-3 { color: $secondary-darken-3; }
+
+.bg-secondary { background: $secondary; }
+.bg-secondary-lighten-1 { background: $secondary-lighten-1; }
+.bg-secondary-lighten-2 { background: $secondary-lighten-2; }
+.bg-secondary-lighten-3 { background: $secondary-lighten-3; }
+.bg-secondary-darken-1 { background: $secondary-darken-1; }
+.bg-secondary-darken-2 { background: $secondary-darken-2; }
+.bg-secondary-darken-3 { background: $secondary-darken-3; }
+
+
+/* Foreground color classes */
+.foreground { color: $foreground; }
+.foreground-lighten-1 { color: $foreground-lighten-1; }
+.foreground-lighten-2 { color: $foreground-lighten-2; }
+.foreground-lighten-3 { color: $foreground-lighten-3; }
+.foreground-darken-1 { color: $foreground-darken-1; }
+.foreground-darken-2 { color: $foreground-darken-2; }
+.foreground-darken-3 { color: $foreground-darken-3; }
+
+.bg-foreground { background: $foreground; }
+.bg-foreground-lighten-1 { background: $foreground-lighten-1; }
+.bg-foreground-lighten-2 { background: $foreground-lighten-2; }
+.bg-foreground-lighten-3 { background: $foreground-lighten-3; }
+.bg-foreground-darken-1 { background: $foreground-darken-1; }
+.bg-foreground-darken-2 { background: $foreground-darken-2; }
+.bg-foreground-darken-3 { background: $foreground-darken-3; }
+
+
+/* Background color classes */
+.background { color: $background; }
+.background-lighten-1 { color: $background-lighten-1; }
+.background-lighten-2 { color: $background-lighten-2; }
+.background-lighten-3 { color: $background-lighten-3; }
+.background-darken-1 { color: $background-darken-1; }
+.background-darken-2 { color: $background-darken-2; }
+.background-darken-3 { color: $background-darken-3; }
+
+.bg-background { background: $background; }
+.bg-background-lighten-1 { background: $background-lighten-1; }
+.bg-background-lighten-2 { background: $background-lighten-2; }
+.bg-background-lighten-3 { background: $background-lighten-3; }
+.bg-background-darken-1 { background: $background-darken-1; }
+.bg-background-darken-2 { background: $background-darken-2; }
+.bg-background-darken-3 { background: $background-darken-3; }
+
+
+/* Surface color classes */
+.surface { color: $surface; }
+.surface-lighten-1 { color: $surface-lighten-1; }
+.surface-lighten-2 { color: $surface-lighten-2; }
+.surface-lighten-3 { color: $surface-lighten-3; }
+.surface-darken-1 { color: $surface-darken-1; }
+.surface-darken-2 { color: $surface-darken-2; }
+.surface-darken-3 { color: $surface-darken-3; }
+
+.bg-surface { background: $surface; }
+.bg-surface-lighten-1 { background: $surface-lighten-1; }
+.bg-surface-lighten-2 { background: $surface-lighten-2; }
+.bg-surface-lighten-3 { background: $surface-lighten-3; }
+.bg-surface-darken-1 { background: $surface-darken-1; }
+.bg-surface-darken-2 { background: $surface-darken-2; }
+.bg-surface-darken-3 { background: $surface-darken-3; }
+
+
+/* Panel color classes */
+.panel { color: $panel; }
+.panel-lighten-1 { color: $panel-lighten-1; }
+.panel-lighten-2 { color: $panel-lighten-2; }
+.panel-lighten-3 { color: $panel-lighten-3; }
+.panel-darken-1 { color: $panel-darken-1; }
+.panel-darken-2 { color: $panel-darken-2; }
+.panel-darken-3 { color: $panel-darken-3; }
+
+.bg-panel { background: $panel; }
+.bg-panel-lighten-1 { background: $panel-lighten-1; }
+.bg-panel-lighten-2 { background: $panel-lighten-2; }
+.bg-panel-lighten-3 { background: $panel-lighten-3; }
+.bg-panel-darken-1 { background: $panel-darken-1; }
+.bg-panel-darken-2 { background: $panel-darken-2; }
+.bg-panel-darken-3 { background: $panel-darken-3; }
+
+
+/* Boost color classes */
+.boost { color: $boost; }
+.boost-lighten-1 { color: $boost-lighten-1; }
+.boost-lighten-2 { color: $boost-lighten-2; }
+.boost-lighten-3 { color: $boost-lighten-3; }
+.boost-darken-1 { color: $boost-darken-1; }
+.boost-darken-2 { color: $boost-darken-2; }
+.boost-darken-3 { color: $boost-darken-3; }
+
+.bg-boost { background: $boost; }
+.bg-boost-lighten-1 { background: $boost-lighten-1; }
+.bg-boost-lighten-2 { background: $boost-lighten-2; }
+.bg-boost-lighten-3 { background: $boost-lighten-3; }
+.bg-boost-darken-1 { background: $boost-darken-1; }
+.bg-boost-darken-2 { background: $boost-darken-2; }
+.bg-boost-darken-3 { background: $boost-darken-3; }
+
+
+/* Warning color classes */
+.warning { color: $warning; }
+.warning-lighten-1 { color: $warning-lighten-1; }
+.warning-lighten-2 { color: $warning-lighten-2; }
+.warning-lighten-3 { color: $warning-lighten-3; }
+.warning-darken-1 { color: $warning-darken-1; }
+.warning-darken-2 { color: $warning-darken-2; }
+.warning-darken-3 { color: $warning-darken-3; }
+
+.bg-warning { background: $warning; }
+.bg-warning-lighten-1 { background: $warning-lighten-1; }
+.bg-warning-lighten-2 { background: $warning-lighten-2; }
+.bg-warning-lighten-3 { background: $warning-lighten-3; }
+.bg-warning-darken-1 { background: $warning-darken-1; }
+.bg-warning-darken-2 { background: $warning-darken-2; }
+.bg-warning-darken-3 { background: $warning-darken-3; }
+
+
+/* Error color classes */
+.error { color: $error; }
+.error-lighten-1 { color: $error-lighten-1; }
+.error-lighten-2 { color: $error-lighten-2; }
+.error-lighten-3 { color: $error-lighten-3; }
+.error-darken-1 { color: $error-darken-1; }
+.error-darken-2 { color: $error-darken-2; }
+.error-darken-3 { color: $error-darken-3; }
+
+.bg-error { background: $error; }
+.bg-error-lighten-1 { background: $error-lighten-1; }
+.bg-error-lighten-2 { background: $error-lighten-2; }
+.bg-error-lighten-3 { background: $error-lighten-3; }
+.bg-error-darken-1 { background: $error-darken-1; }
+.bg-error-darken-2 { background: $error-darken-2; }
+.bg-error-darken-3 { background: $error-darken-3; }
+
+
+/* Success color classes */
+.success { color: $success; }
+.success-lighten-1 { color: $success-lighten-1; }
+.success-lighten-2 { color: $success-lighten-2; }
+.success-lighten-3 { color: $success-lighten-3; }
+.success-darken-1 { color: $success-darken-1; }
+.success-darken-2 { color: $success-darken-2; }
+.success-darken-3 { color: $success-darken-3; }
+
+.bg-success { background: $success; }
+.bg-success-lighten-1 { background: $success-lighten-1; }
+.bg-success-lighten-2 { background: $success-lighten-2; }
+.bg-success-lighten-3 { background: $success-lighten-3; }
+.bg-success-darken-1 { background: $success-darken-1; }
+.bg-success-darken-2 { background: $success-darken-2; }
+.bg-success-darken-3 { background: $success-darken-3; }
+
+
+/* Accent color classes */
+.accent { color: $accent; }
+.accent-lighten-1 { color: $accent-lighten-1; }
+.accent-lighten-2 { color: $accent-lighten-2; }
+.accent-lighten-3 { color: $accent-lighten-3; }
+.accent-darken-1 { color: $accent-darken-1; }
+.accent-darken-2 { color: $accent-darken-2; }
+.accent-darken-3 { color: $accent-darken-3; }
+
+.bg-accent { background: $accent; }
+.bg-accent-lighten-1 { background: $accent-lighten-1; }
+.bg-accent-lighten-2 { background: $accent-lighten-2; }
+.bg-accent-lighten-3 { background: $accent-lighten-3; }
+.bg-accent-darken-1 { background: $accent-darken-1; }
+.bg-accent-darken-2 { background: $accent-darken-2; }
+.bg-accent-darken-3 { background: $accent-darken-3; }
+
+
+
+# ------------------------------------------------------------------------------
+
+/* Auto-contrast text colors (adapts based on background) */
+.text { color: $text; }
+.text-muted { color: $text-muted; }
+.text-disabled { color: $text-disabled; }
+
+/* Colored text (guaranteed legible on $background, $surface, $panel) */
+.text-primary { color: $text-primary; }
+.text-secondary { color: $text-secondary; }
+.text-accent { color: $text-accent; }
+.text-warning { color: $text-warning; }
+.text-error { color: $text-error; }
+.text-success { color: $text-success; }
+
+/* Muted background colors (for use with corresponding text colors) */
+.bg-primary-muted { background: $primary-muted; }
+.bg-secondary-muted { background: $secondary-muted; }
+.bg-accent-muted { background: $accent-muted; }
+.bg-warning-muted { background: $warning-muted; }
+.bg-error-muted { background: $error-muted; }
+.bg-success-muted { background: $success-muted; }
+
+
+# ------------------------------------------------------------------------------
+.bold {
+    text-style: bold;
+}
+
+.italic {
+    text-style: italic;
+}
